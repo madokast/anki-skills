@@ -1,0 +1,3 @@
+[submodule "anki-batch"]
+	path = anki-batch
+	url = https://github.com/madokast/anki-batch.git
